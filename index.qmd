@@ -1,0 +1,12 @@
+---
+title: "STAT XXX"
+subtitle: "University of Nebraska--Lincoln"
+about: 
+  template: jolla
+  links:
+    - icon: house
+      text: All courses
+      href: https://UNL-stat-teaching.github.io/
+---
+
+**Course description:**

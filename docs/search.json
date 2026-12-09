@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "2-notes/notes.html",
+    "href": "2-notes/notes.html",
+    "title": "Notes",
+    "section": "",
+    "text": "STAT XXX Syllabus"
+  },
+  {
+    "objectID": "2-notes/notes.html#section-1",
+    "href": "2-notes/notes.html#section-1",
+    "title": "Notes",
+    "section": "Section 1",
+    "text": "Section 1\nThis is where course notes go."
+  },
+  {
+    "objectID": "2-notes/notes.html#section-2",
+    "href": "2-notes/notes.html#section-2",
+    "title": "Notes",
+    "section": "Section 2",
+    "text": "Section 2\nThis is a section that requires two columns.\n\n\nThis is column 1\n\nThis is column 2"
+  },
+  {
+    "objectID": "1-assignments/assignments.html",
+    "href": "1-assignments/assignments.html",
+    "title": "Assignments",
+    "section": "",
+    "text": "Unless otherwise stated, all assignments are due by 5 p.m. on Canvas.\n\n\n\nProject\nDue date\nData\nSolutions\nNotes\n\n\n\n\nSample Assignment\nDecember 9, 2026"
+  },
+  {
+    "objectID": "1-assignments/sample-assignment/hw1.html",
+    "href": "1-assignments/sample-assignment/hw1.html",
+    "title": "Assignment 1",
+    "section": "",
+    "text": "This is a sample assignment."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "STAT XXX",
+    "section": "",
+    "text": "Course description:"
+  }
+]
