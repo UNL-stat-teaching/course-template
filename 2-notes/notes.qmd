@@ -25,3 +25,16 @@ This is column 1
 This is column 2
 :::
 :::
+
+## Section 3
+
+Here are some examples of using different document types.
+
+- [sample.docx](sample.docx)
+- [sample.pdf](sample.pdf)
+- [sample.xlsx](sample.xlsx)
+- [sample.csv](sample.csv)
+
+If notes are made using a qmd file, reference the filepath with the .qmd extension.
+
+- [Lecture 1](sample-notes.qmd)
