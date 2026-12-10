@@ -67,6 +67,6 @@
     "href": "index.html",
     "title": "STAT XXX",
     "section": "",
-    "text": "This is the course homepage.\nCourse description:\nYou can bookmark the page using:\nrepository-name.github.io\nMake sure that the page is enabled in GitHub by going to Settings -&gt; Pages -&gt; Branch: main “/docs” -&gt; Save"
+    "text": "This is the course homepage.\nCourse description:\nYou can bookmark the page using:\nunl-stat-teaching.github.io/repository-name\nMake sure that the page is enabled in GitHub by going to Settings -&gt; Pages -&gt; Branch: main “/docs” -&gt; Save"
   }
 ]

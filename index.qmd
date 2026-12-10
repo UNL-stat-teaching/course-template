@@ -18,6 +18,6 @@ This is the course homepage.
 
 You can bookmark the page using:
 
-**repository-name.github.io**
+**unl-stat-teaching.github.io/repository-name**
 
 Make sure that the page is enabled in GitHub by going to Settings -> Pages -> Branch: main "/docs" -> Save
