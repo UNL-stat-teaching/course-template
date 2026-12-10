@@ -7,6 +7,7 @@ project:
     - "*.doc"
     - "*.xlsx"
     - "*.sas"
+    - ".r"
     - "!99-hidden/"
   render:
     - "*.qmd"
@@ -15,7 +16,6 @@ website:
   title: "STAT XXX"
   navbar:
     left: 
-      - text: "Canvas"
       - text: "Assignments"
         href: 1-assignments/assignments.qmd
       - text: "Notes"

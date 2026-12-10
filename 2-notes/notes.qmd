@@ -28,7 +28,7 @@ This is column 2
 
 ## Section 3
 
-Here are some examples of using different document types.
+Here are some examples of using different document types. All of these were created elsewhere and with a Quarto document.
 
 - [sample.docx](sample.docx)
 - [sample.pdf](sample.pdf)
