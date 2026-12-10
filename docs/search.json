@@ -60,13 +60,13 @@
     "href": "2-notes/notes.html#section-3",
     "title": "Notes",
     "section": "Section 3",
-    "text": "Section 3\nHere are some examples of using different document types.\n\nsample.docx\nsample.pdf\nsample.xlsx\nsample.csv\n\nIf notes are made using a qmd file, reference the filepath with the .qmd extension.\n\nLecture 1"
+    "text": "Section 3\nHere are some examples of using different document types. All of these were created elsewhere and with a Quarto document.\n\nsample.docx\nsample.pdf\nsample.xlsx\nsample.csv\n\nIf notes are made using a qmd file, reference the filepath with the .qmd extension.\n\nLecture 1"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "STAT XXX",
     "section": "",
-    "text": "Course description:"
+    "text": "This is the course homepage.\nCourse description:\nYou can bookmark the page using:\nrepository-name.github.io\nMake sure that the page is enabled in GitHub by going to Settings -&gt; Pages -&gt; Branch: main “/docs” -&gt; Save"
   }
 ]
